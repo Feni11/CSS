@@ -1,0 +1,632 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 1140px;
+  margin: auto;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.align-items-center {
+  align-items: center !important;
+  justify-content: space-between;
+}
+
+.header {
+  width: 100%;
+}
+
+/* top bar */
+.top-bar {
+  width: 100%;
+  align-items: center;
+}
+
+.l-33 {
+  font-size: 15px;
+  width: 33.33%;
+  padding: 12px 0;
+  text-align: left;
+  font-family: poppins, sans-serif;
+}
+
+.c-33 {
+  font-size: 15px;
+  width: 33.33%;
+  padding: 9px 0;
+  text-align: center;
+  font-family: poppins, sans-serif;
+}
+
+.r-33 {
+  font-size: 15px;
+  width: 33.33%;
+  padding: 12px 0;
+  font-family: poppins, sans-serif;
+}
+
+.language ul {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 0 5px;
+  font-family: poppins, sans-serif;
+}
+
+.language a {
+  margin: 0 20px 0 0;
+  color: black;
+}
+
+.language i {
+  margin: 0 3px 0 0;
+  font-size: 14px;
+}
+
+.language ul {
+  color: black;
+}
+
+.language ul ul {
+  display: none;
+  position: absolute;
+}
+
+.language ul ul li {
+  position: relative;
+}
+
+.language ul ul li:hover {
+  background-color: rgb(242, 247, 249);
+}
+
+.language ul li:hover ul {
+  display: block;
+  border: 2px solid white;
+  border: 10px;
+  background-color: white;
+  width: 90px;
+  padding: 3px 0;
+}
+
+/* main header */
+.main-header {
+  width: 100%;
+  margin: 20px 0 30px 0;
+  /* border-bottom: 1px solid rgb(113, 169, 192); */
+}
+
+.m1-33 h1 {
+  font-size: 26px;
+  color: #2D465E;
+}
+
+.input-grp {
+  border: 1px solid rgb(167, 165, 165);
+  border-radius: 50px;
+  width: 100%;
+}
+
+.m2-33 .input {
+  border: none;
+  width: 285px;
+  padding: 10px;
+  border-radius: 30px;
+  outline: none;
+}
+
+input::placeholder {
+  color: rgb(167, 165, 165);
+}
+
+.m2-33 button {
+  background: #0047ab;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 50px;
+  width: 50px;
+  margin-right: 2px;
+}
+
+.m3-33 a {
+  color: black;
+  margin: 0 0 0 20px;
+  font-size: 22px;
+}
+
+.m3-33 a:hover {
+  color: #0a4db8;
+}
+
+/* navigation */
+.header-nav {
+  width: 100%;
+}
+
+.nav {
+  margin: 0 10px 0 0;
+}
+
+.navmenu ul {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+.navmenu ul li {
+  font-size: 15px;
+  position: relative;
+}
+
+.navmenu ul li a {
+  color: black;
+  font-family: poppins, sans-serif;
+  font-size: 15px;
+}
+
+.navmenu ul ul {
+  display: none;
+  position: absolute;
+  width: 120px;
+}
+
+.navmenu ul ul li a {
+  position: relative;
+}
+
+.navmenu ul ul ul {
+  position: absolute;
+  left: -100%;
+  top: 0;
+  display: none;
+}
+
+.navmenu ul li:hover>ul {
+  display: block;
+  border: 1px solid white;
+  border-radius: 10px;
+  /* background-color: rgb(242, 247, 249); */
+}
+
+.navmenu ul li a:hover {
+  color: blue;
+  border: 1px solid white;
+  border-radius: 10px;
+  /* background-color: rgb(242, 247, 249); */
+}
+
+/* main */
+
+.hero {
+  width: 100%;
+  padding: 100px 0;
+  position: relative;
+}
+
+.t-50 {
+  width: 50%;
+}
+
+.collaction {
+  font-size: 14px;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background-color: #ccdffe;
+  color: #0a4db8;
+  padding: 9px 18px;
+}
+
+.t-50 h1 {
+  font-size: 56px;
+  font-weight: 700;
+  margin: 20px 0 24px 0;
+  font-family: Nunito, sans-serif;
+  color: #2d465e;
+  line-height: 1.2;
+}
+
+.text span {
+  color: #0a4db8;
+  border-bottom: 8px solid #ccdffe;
+}
+
+.t-50 p {
+  font-family: Nunito, sans-serif;
+  font-size: 18px;
+  margin: 0 75px 40px 0;
+  line-height: 1.6;
+}
+
+.btn {
+  margin: 0 0 45px 0;
+}
+
+.btn .shop {
+  font-size: 15px;
+  background-color: #0a4db8;
+  color: white;
+  border: 1px solid transparent;
+  padding: 13px 19px;
+  border-radius: 5px;
+  margin: 0 10px 0 0;
+  font-family: Nunito, sans-serif;
+}
+
+.btn .view {
+  background-color: white;
+  color: black;
+  border: 1px solid #2d465e;
+  padding: 13px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: Nunito, sans-serif;
+}
+
+.hero-features {
+  display: flex;
+}
+
+.hero-features i {
+  color: #0047ab;
+  margin: 0 0px 10px 0;
+}
+
+.hero-features span {
+  color: #000000;
+  font-weight: 100;
+  margin: 0 24px 0px 9px;
+}
+
+.t-40 {
+  width: 50%;
+}
+
+.hero-img img {
+  width: 100%;
+  position: relative;
+}
+
+/* floating 1 */
+.floating1 {
+  width: 18%;
+  top: 25.5%;
+  right: 30.5%;
+  box-shadow: 0px 10px 39px rgb(204, 202, 202);
+  border-radius: 15px;
+  background-color: white;
+  display: flex;
+  position: absolute;
+}
+
+.floating-img1 {
+  width: 30%;
+}
+
+.floating-img1 img {
+  width: 100%;
+  height: 77px;
+  padding: 10px 0 5px 8px;
+}
+
+.img-inf1 {
+  width: 70%;
+  height: 77px;
+}
+
+.img-inf1 h1 {
+  font-size: 14px;
+  font-family: Nunito, sans-serif;
+  margin: 20px 0 7px 10px;
+  font-weight: 100;
+}
+
+.img-inf1 span {
+  font-size: 14px;
+  font-family: poppins, sans-serif;
+  margin: 0 0 0 10px;
+  color: #0a4db8;
+  font-weight: 700;
+}
+
+/* floating 2 */
+.floating2 {
+  width: 16%;
+  height: 78px;
+  bottom: 26.5%;
+  right: 0;
+  box-shadow: 0px 10px 39px rgb(204, 202, 202);
+  border-radius: 15px;
+  background-color: white;
+  display: flex;
+  position: absolute;
+}
+
+.floating-img2 {
+  width: 40%;
+}
+
+.floating-img2 img {
+  width: 100%;
+  padding: 7px 0 2px 8px;
+}
+
+.img-inf2 {
+  width: 60%;
+}
+
+.img-inf2 h1 {
+  font-size: 14px;
+  font-family: Nunito, sans-serif;
+  margin: 18px 0 7px 10px;
+  font-weight: 100;
+}
+
+.img-inf2 span {
+  font-size: 14px;
+  font-family: poppins, sans-serif;
+  margin: 0 0 0 10px;
+  color: #0a4db8;
+  font-weight: 700;
+}
+
+/* discount */
+
+.discount {
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  border: 1px solid black;
+  border-radius: 50%;
+  border-radius: 50%;
+  top: 20%;
+  right: 7%;
+  background-color: #0a4db8;
+  padding: 15px 17px;
+}
+
+.discount .percent {
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.discount .text {
+  color: white;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* footer */
+
+.main {
+  width: 100%;
+  padding: 0px 0 60px 0
+}
+
+/* footer section 1 */
+.f-sec1 {
+  width: 24.5%;
+}
+
+.f-sec1 p {
+  font-size: 14px;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans",
+    "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  padding: 16px 0 20px 0;
+  line-height: 1.7;
+}
+
+.contact-item {
+  padding: 0 0 15px 0;
+  display: flex;
+}
+
+.contact-item i {
+  font-size: 18\px;
+  margin-right: 12px;
+  margin-top: 3px;
+}
+
+.loc i {
+  margin-top: 13px;
+}
+
+.contact-item span {
+  font-size: 15px;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  text-align: left;
+  color: rgb(104, 104, 104);
+}
+
+/* footer section 2 */
+.f-sec2 {
+  width: 17%;
+}
+
+.footer-widge h4 {
+  padding: 0 0 25px 0;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.footer-links li {
+  padding: 0 0 12px 0;
+}
+
+.footer-links a {
+  position: relative;
+  color: rgb(104, 104, 104);
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.footer-links a:hover {
+  color: #0a4db8;
+  padding-left: 5px;
+}
+
+.link::after {
+  content: "";
+  width: 0%;
+  height: 10%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  border-bottom: 2px solid #0a4db8;
+  transition: 0.5s;
+}
+
+.footer-links a:hover::after {
+  width: 100%;
+}
+
+/* footer section 3 */
+.f-sec3 {
+  width: 17%;
+}
+
+/* footer section 4 */
+.f-sec4 {
+  width: 17%;
+}
+
+/* footer section 5 */
+.f-sec5 {
+  width: 24.5%;
+}
+
+.footer-widge p {
+  color: rgb(104, 104, 104);
+  font-size: 15px;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.app-buttons {
+  display: flex;
+  margin: 20px 0 20px 0;
+  transition: 0.8s;
+}
+
+.app-btn:hover {
+  color: white;
+  background-color: #0a4db8;
+  transform: translateY(-3px);
+}
+
+.app-btn {
+  border: 1px solid transparent;
+  border-radius: 4px;
+  margin: 0 15px 0 0;
+  background-color: rgb(0 0 0 / 10%);
+  padding: 10px 13px;
+  border-radius: 8px;
+}
+
+.app-btn i {
+  font-size: 18px;
+}
+
+.app-btn span {
+  font-size: 14px;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  padding: 0 0 0 1px;
+  font-weight: 600;
+}
+
+.social-links h5 {
+  color: rgb(104, 104, 104);
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 15px;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.social-icons a {
+  display: inline-flex;
+  border-radius: 50%;
+  font-size: 16px;
+  width: 35px;
+  height: 35px;
+  align-items: center;
+  background-color: rgb(0 0 0 / 10%);
+  margin: 0 9px 10px 0;
+  justify-content: center;
+  color: black;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: white;
+  background-color: #0a4db8;
+  transform: rotate(360deg);
+}
+
+/* footer bottom */
+.footer-bottom {
+  width: 100%;
+  background-color: #f0f3f8;
+}
+
+.payment {
+  justify-content: center;
+  padding: 40px 0 0 0;
+}
+
+.payment span {
+  margin-right: 15px;
+  font-weight: 500;
+  color: #6b7280;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.payment-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.payment-icons i {
+  color: #6b7280;
+  font-size: 22px;
+  transition: color 0.3s ease;
+}
+
+.payment-icons i:hover {
+  color: #0a4db8;
+}
+
+.legal-links {
+  justify-content: center;
+  display: flex;
+  gap: 10px;
+  padding: 20px 0 15px 0;
+}
+
+.legal-links a {
+  color: rgb(104, 104, 104);
+  font-size: 13.5px;
+  transition: color 0.3s ease;
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.legal-links a:hover {
+  color: #0a4db8;
+}
+
+.copy-right {
+  justify-content: center;
+}
+
+.copy-right p {
+  font-family: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+  font-weight: 400;
+  padding: 0 0 20px 0;
+}
